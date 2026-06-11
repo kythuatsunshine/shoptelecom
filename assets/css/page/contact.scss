@@ -1,0 +1,44 @@
+.contact {
+  padding: 20px 0px;
+  background-color: #fff;
+  .header {
+    text-align: center;
+    padding-bottom: 50px;
+
+    .header_h1 {
+      font-size: 33px;
+      color: #116c3b;
+      font-family: "FSMagistralBold" !important;
+    }
+  }
+  .button {
+    padding: 8px 20px !important;
+  }
+}
+.support {
+  background: #f7f7f7ff;
+  padding: 20px;
+  .header {
+    text-align: center;
+    padding-bottom: 50px;
+
+    .header_h1 {
+      font-size: 30px;
+      font-weight: 600;
+      color: #116c3b;
+      font-family: "FSMagistralBold" !important;
+    }
+  }
+  .supportItem{
+    max-width: 280px;
+    margin-bottom: 30px;
+    cursor: pointer;
+    .button-border-wrapper{
+      transition: 0.5s ease;
+      &:hover{
+        transform: scale(1.05);
+      }
+    }
+
+  }
+}

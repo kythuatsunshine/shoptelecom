@@ -1,0 +1,54 @@
+.rules {
+  background-color: #f7f7f7;
+  padding: 20px 0px;
+  .section {
+    margin: 20px 0px;
+    .header {
+      font-size: 18px;
+      font-family: "FSMagistralBold" !important;
+      color: #116c3b;
+    }
+    .content_bold {
+      font-size: 18px;
+      font-family: "Robotos" !important;
+    }
+    .content {
+      font-size: 18px;
+      font-family: "Robotos" !important;
+    }
+  }
+}
+@media (max-width: 768px) {
+  .bannerChildMobile {
+    display: block;
+        .content{
+        color: #09592bff;
+        font-size: 28px;
+        font-family: "FSMagistralBold";
+    }
+    .contentsecond{
+        color: #09592bff;
+        font-size: 18px;
+        font-family: "Robotomedium";
+    }
+  }
+  .bannerChild {
+    display: none;
+  }
+  .section {
+    margin: 20px 0px;
+    .header {
+      font-size: 16px;
+      font-family: "FSMagistralBold" !important;
+      color: #116c3b;
+    }
+    .content_bold {
+      font-size: 16px;
+      font-family: "Robotos" !important;
+    }
+    .content {
+      font-size: 16px;
+      font-family: "Robotos" !important;
+    }
+  }
+}

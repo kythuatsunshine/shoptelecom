@@ -1,0 +1,204 @@
+.about {
+  .video {
+    padding: 50px 0px;
+
+    .youtube {
+      max-width: 540px;
+    }
+  }
+
+  .aboutSunshine {
+    display: none;
+  }
+
+  .header {
+    text-align: center;
+    padding-bottom: 50px;
+
+    .header_h1 {
+      font-size: 33px;
+      color: #116c3b;
+      font-family: "FSMagistralBold" !important;
+      //   letter-spacing: 2px;
+    }
+  }
+
+  .gradient-border-wrapper {
+    padding: 2px 2px 2px 2px;
+    border-top-left-radius: 42px;
+    border-bottom-right-radius: 42px;
+    border: none;
+    max-width: 480px;
+    margin-bottom: 30px;
+
+    .content {
+      display: flex;
+      background: #f7f7f7ff;
+      padding: 30px 30px;
+      border-top-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+      gap: 30px;
+      align-items: center;
+      justify-content: space-around;
+
+      &:hover {
+        box-shadow: rgba(0, 0, 0, 0.14) 0px 4px 14px 0px;
+      }
+
+      img {
+        max-height: 80px;
+      }
+
+      .highlight {
+        font-family: "FSMagistralBold" !important;
+        color: #116c3b;
+        font-size: 16px;
+      }
+
+      font-size: 16px;
+      font-family: "Robotos";
+    }
+  }
+
+  .yellow {
+    background: linear-gradient(to right, #ffe201ff, #ffe201ff);
+  }
+
+  .band {
+    background: linear-gradient(to right, #ffe201ff, #08a20eff);
+  }
+
+  .bg_gray {
+    padding: 30px 0px;
+    background-color: #f7f7f7;
+
+    .coreValue {
+      // display: flex;
+      // justify-content: space-evenly;
+      // flex-wrap: wrap;
+      justify-content: center;
+
+      img {
+        max-width: 100%;
+      }
+
+      .box_value {
+        position: relative;
+        margin-bottom: 10px;
+        display: flex;
+        justify-content: center;
+
+        .content {
+          position: absolute;
+          top: 50%;
+          /* Đẩy xuống 50% từ trên */
+          left: 45%;
+          /* Đẩy sang 50% từ trái */
+          transform: translate(-45%, -50%);
+          /* Dịch chuyển ngược lại 50% kích thước của chính nó */
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+
+          .header_detail {
+            font-family: "FSMagistralBold" !important;
+            color: #116c3b;
+            font-size: 18px;
+            margin-bottom: 10px;
+          }
+
+          .value {
+            min-height: 240px;
+            font-size: 16px;
+            font-family: "Robotos";
+          }
+        }
+
+        transition: 1s ease;
+
+        &:hover {
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+
+  .body {
+    .header_h1 {
+      font-size: 33px;
+      color: #116c3b;
+      font-family: "FSMagistralBold" !important;
+      //   letter-spacing: 2px;
+    }
+    .header_h2 {
+      // font-size: 33px;
+      color: #116c3b;
+      font-family: "FSMagistralBold" !important;
+      //   letter-spacing: 2px;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .about {
+    .bg_gray {
+      .coreValue {
+        .box_value {
+          .content {
+            .value {
+              font-size: 15px !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 970px) {
+  .about {
+    .bg_gray {
+      .coreValue {
+        .box_value {
+          .content {
+            .value {
+              font-size: 14px !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    .aboutSunshine {
+      display: flex;
+      justify-content: center;
+      padding-bottom: 0px !important;
+    }
+
+    .header_h1 {
+      text-align: center;
+    }
+
+    .banner {
+      display: none;
+    }
+
+    .bg_gray {
+      .coreValue {
+        .box_value {
+          .content {
+            top: 60%;
+
+            .value {
+              font-size: 12px !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}

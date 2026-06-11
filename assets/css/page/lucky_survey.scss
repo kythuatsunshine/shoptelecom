@@ -1,0 +1,61 @@
+.lucky_body {
+    @media only screen and (max-width: 1920px) {
+        .lucky_survey {
+            width: 100vw;
+            // height: 100dvh;
+            background-image: url("~assets/img/lucky_survey/web_vi.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            // background-position: center center;
+            .wrapper {
+                background-image: url("~assets/img/lucky/boder.png");
+                background-size: cover;
+                position: absolute;
+                left: 75%;
+                top: 50%;
+            }
+            .hc-luckywheel {
+                position: absolute;
+                top: 50%;
+                left: 75%;
+                box-shadow: 0 2px 3px #333, 0 0 2px #000;
+                z-index: 100;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+        .lucky_survey {
+            width: auto;
+            height: 100vh;
+            background-image: url("~assets/img/lucky_survey/mb_vi.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center center;
+
+            .logo {
+                max-width: 80%;
+                margin-bottom: 20px;
+                margin-top: 10px;
+            }
+
+            .hc-luckywheel {
+                border: none;
+                box-shadow: 0 2px 3px #333, 0 0 2px #000;
+                margin-left: 0px;
+                top: 77%;
+                left: 50%;
+                position: absolute;
+            }
+
+            .wrapper {
+                background-image: url("~assets/img/lucky/boder.png");
+                background-size: cover;
+                position: absolute;
+                left: 50%;
+                top: 77%;
+            }
+        }
+    }
+
+}

@@ -1,0 +1,721 @@
+.landding {
+  .banner {
+    background-color: #f7f7f7;
+
+    .image {
+      img {
+        max-width: 100%;
+        border-radius: 20px;
+      }
+    }
+
+    .function {
+      // display: flex;
+      // justify-content: space-evenly;
+      padding: 40px 40px 0px 40px;
+      // gap: 20px;
+      flex-wrap: wrap;
+
+      .feature {
+        width: 100%;
+        height: 150px;
+        background: #ffffff;
+        border-radius: 10px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-direction: column;
+        padding: 10px;
+        font-family: "FSMagistralBold" !important;
+        font-size: 19px;
+        margin-bottom: 20px;
+        cursor: pointer;
+        img {
+          transition: transform 0.5s ease !important;
+          &:hover {
+            transform: scale(1.1);
+          }
+        }
+        p{
+          margin: 0px !important;
+        }
+      }
+    }
+  }
+
+  .introduce {
+    padding: 50px 0px;
+
+    .video {
+    }
+
+    .detail {
+      font-size: 16px;
+      font-family: "Robotos";
+      padding-top: 10px;
+      color: #44494d;
+    }
+  }
+
+  .header {
+    text-align: center;
+    padding-bottom: 50px;
+
+    .header_h1 {
+      font-size: 33px;
+      color: #116c3b;
+      font-family: "FSMagistralBold" !important;
+    }
+  }
+
+  .reasonChoose {
+    background-color: #f7f7f7;
+    padding: 50px 0px;
+
+    .function {
+      display: flex;
+      justify-content: space-evenly;
+      padding: 10px;
+      // gap: 20px;
+      flex-wrap: wrap;
+      border: solid 2px #116c3b;
+      border-radius: 10px;
+
+      .feature {
+        img {
+          padding-bottom: 10px;
+          transition: transform 0.5s ease;
+          &:hover {
+            transform: scale(1.1);
+          }
+        }
+
+        width: 220px;
+        // border-radius: 10px;
+        display: flex;
+        // justify-content: space-around;
+        align-items: center;
+        flex-direction: column;
+        padding: 10px 18px;
+        font-family: "FSMagistralBold" !important;
+        font-weight: 500;
+        font-size: 19px;
+        text-align: center;
+
+        .detail {
+          font-size: 16px;
+          font-family: "Robotos";
+          color: #44494d;
+          margin-bottom: 0px;
+        }
+      }
+
+      .borderFirst::after {
+        content: "";
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        height: 55.66%;
+        /* 2/3 chiều cao */
+        border-right: #116c3b 1px solid;
+      }
+
+      .borderLast::after {
+        content: "";
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        height: 55.66%;
+        /* 2/3 chiều cao */
+        border-right: #116c3b 1px solid;
+      }
+    }
+  }
+
+  .partner {
+    padding: 50px 15px;
+  }
+
+  .priority {
+    background-color: #f7f7f7;
+    padding: 50px 0px;
+
+    img {
+      max-width: 100%;
+      padding-bottom: 10px;
+      transition: transform 0.5s ease;
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+
+    .rigt_img {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+  }
+
+  .product {
+    padding: 30px 0px;
+    background-color: #f7f7f7;
+    position: relative;
+
+    .body_product {
+      display: flex;
+      justify-content: center;
+
+      .row {
+        justify-content: center;
+      }
+
+      .product_detail {
+        border-radius: 8px;
+        width: 100% !important;
+        padding-bottom: 50px;
+        .product_frame {
+          position: relative;
+          margin-bottom: 20px;
+          height: 148px;
+          max-width: 255px;
+          transition: transform 0.5s ease;
+          &:hover {
+            transform: scale(1.05);
+          }
+        }
+        img {
+          max-width: 100%;
+        }
+        .header_product {
+          background-color: #116c3b;
+          color: #ffffff;
+          padding: 5px 7px;
+          text-align: center;
+          text-transform: uppercase;
+          font-size: 18px;
+          font-family: "FSMagistralBold" !important;
+          border-top-right-radius: 15px;
+          border-top-left-radius: 15px;
+        }
+
+        .header_product_yellow {
+          background: linear-gradient(
+            to right,
+            #07a10dff,
+            #f9df01ff
+          ) !important;
+        }
+
+        .gradient-border-wrapper {
+          padding: 0px 1px 1px 1px;
+          background: linear-gradient(to right, #ffe201ff, #08a20eff);
+          border-bottom-right-radius: 12px;
+          border: none;
+
+          .bottom_product {
+            display: flex;
+            justify-content: center;
+            background: white;
+            padding: 10px 30px;
+            border-bottom-right-radius: 10px;
+
+            img {
+              max-width: 100%;
+            }
+          }
+        }
+
+        .content {
+          .head {
+            font-size: 17px;
+            font-family: "FSMagistral-Medium" !important;
+            color: #2c2f31;
+            font-weight: 600;
+          }
+
+          .key {
+            font-size: 18px;
+            font-family: "Robotomedium";
+            color: #2c2f31;
+          }
+
+          .value {
+            font-size: 18px;
+            font-family: "FSMagistral-Medium" !important;
+            font-weight: 600;
+            color: #2c2f31;
+          }
+
+          .price {
+            color: #ff8b00ff;
+            font-size: 20px;
+            font-family: "FSMagistralBold" !important;
+          }
+
+          .action {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #2c2f31;
+            margin-top: 10px;
+
+            .detail {
+              font-size: 17px;
+              font-family: "BeauSansBold";
+              cursor: pointer;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .feedback {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    .gradient-border-wrapper {
+      padding: 2px 2px 2px 2px;
+      background: linear-gradient(to right, #ffe201ff, #08a20eff);
+      // border-bottom-right-radius: 12px;
+      border-radius: 150px;
+      border: none;
+      .body_slide {
+        display: flex;
+        background: white;
+        padding: 20px 20px;
+        border-radius: 150px;
+        gap: 30px;
+        align-items: center;
+        img {
+          max-width: 200px;
+          border-radius: 50%;
+        }
+        .content {
+          .name {
+           display: flex;
+           justify-content: start;
+            font-size: 18px;
+            font-family: "FSMagistralBold";
+            color: #116c3b;
+            ._en {
+              font-family: "FSMagistral" !important;
+            }
+          }
+          .detail {
+            font-family: "Robotos" !important;
+            font-size: 16px;
+            padding-top: 15px;
+            text-align: start;
+          }
+          .line {
+            padding: 10px;
+            width: 75%;
+            float: right;
+            border-bottom: #116c3b 2px solid;
+            margin-right: 30px;
+          }
+          .rate {
+            padding-top: 30px;
+            float: right;
+            margin-right: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: "FSMagistralBold" !important;
+            font-size: 17px;
+            color: #116c3b;
+          }
+        }
+      }
+    }
+    .slide {
+      width: 80%;
+      text-align: center;
+    }
+  }
+
+  .news {
+    padding: 30px 0px;
+    background-color: #f7f7f7;
+    .new {
+      cursor: pointer;
+      .border_new {
+        overflow: hidden;
+        img {
+          object-fit: cover;
+          object-position: center;
+          transition: 0.4s ease-in-out;
+          width: 100%;
+          &:hover {
+            transform: scale(1.05);
+          }
+        }
+
+        .content {
+          position: relative;
+          border: #116c3b 1px solid;
+          border-top-left-radius: 20px;
+          padding: 20px;
+          background-color: #ffffff;
+          margin-top: -14px;
+
+          .date {
+            font-size: 16px;
+            font-family: "Robotomedium";
+            color: #44494d;
+            text-transform: uppercase;
+          }
+          .day {
+            font-size: 16px;
+            font-family: "Robotomedium";
+            color: #44494d;
+            text-transform: uppercase;
+          }
+
+          .title {
+            font-family: "FSMagistralBold";
+            font-size: 18px;
+            color: #4d454c;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 970px) {
+  .landding {
+    .product {
+      .body_product {
+        gap: 30px;
+      }
+    }
+    .feedback {
+      .navigate {
+        width: 30px !important;
+      }
+      .gradient-border-wrapper {
+        .body_slide {
+          padding: 10px !important;
+          gap: 5px !important;
+          img {
+            max-width: 150px !important;
+            max-height: 150px !important;
+          }
+          .content {
+            text-align: left !important;
+            .name {
+              font-size: 14px !important;
+            }
+            .detail {
+              font-family: "Robotos" !important;
+              font-size: 13px !important;
+              padding-top: 3px !important;
+            }
+            .line {
+              padding: 3px !important;
+              float: left !important;
+              margin-right: 12px !important;
+            }
+            .rate {
+              padding-top: 3px !important;
+              float: left !important;
+              margin-right: 12px !important;
+              font-family: "FSMagistralBold" !important;
+              font-size: 14px !important;
+            }
+          }
+        }
+      }
+      .slide {
+        width: 85%;
+        text-align: center;
+      }
+    }
+  }
+  .reasonChoose {
+    .function {
+      .borderFirst {
+        &::after {
+          content: "";
+          position: absolute;
+          right: 0;
+          bottom: 0;
+          height: 66.66%;
+          /* 2/3 chiều cao */
+          border-right: #116c3b 1px solid !important;
+        }
+      }
+
+      .borderLast::after {
+        content: "";
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        height: 66.66%;
+        /* 2/3 chiều cao */
+        border-right: none !important;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .landding {
+    .header {
+      text-align: left !important;
+      padding-bottom: 25px !important;
+
+      .header_h1 {
+        font-size: 28px !important;
+        color: #116c3b;
+        font-family: "FSMagistralBold" !important;
+      }
+    }
+
+    .banner {
+      .container {
+        padding-right: 0px;
+        padding-left: 0px;
+      }
+
+      .image {
+        img {
+          max-width: 100%;
+          border-radius: 0px !important;
+        }
+      }
+    }
+
+    .reasonChoose {
+      .function {
+        .borderFirst {
+          &::after {
+            content: "";
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            height: 66.66%;
+            /* 2/3 chiều cao */
+            border-right: #116c3b 1px solid !important;
+          }
+        }
+
+        .borderLast::after {
+          content: "";
+          position: absolute;
+          right: 0;
+          bottom: 0;
+          height: 66.66%;
+          /* 2/3 chiều cao */
+          border-right: none !important;
+        }
+      }
+    }
+
+    .product {
+      .body_product {
+        gap: 30px;
+      }
+    }
+
+    .priority {
+      padding: 20px 0px !important;
+    }
+
+    .news {
+      padding: 20px 0px;
+
+      .new {
+        display: flex;
+        align-items: center;
+
+        img {
+          max-width: 30% !important;
+        }
+
+        .content {
+          position: relative;
+          border: none !important;
+          border-top-left-radius: 0px !important;
+          padding: 10px;
+          background-color: #f7f7f7 !important;
+          margin-top: 0px !important;
+          .day {
+            font-family: "FSMagistralBold";
+          }
+          .title {
+            font-family: "FSMagistralBold";
+            font-size: 14px !important;
+          }
+        }
+      }
+    }
+    .feedback {
+      display: flex;
+      justify-content: space-between;
+      .navigate {
+        width: 25px !important;
+      }
+      .gradient-border-wrapper {
+        padding: 2px 2px 2px 2px;
+        border: none;
+        .body_slide {
+          padding: 7px !important;
+          gap: 7px !important;
+          img {
+            max-width: 100px !important;
+            max-height: 100px !important;
+            border-radius: 50%;
+          }
+          .content {
+            text-align: left !important;
+            .name {
+              font-size: 12px !important;
+              font-family: "FSMagistralBold";
+              color: #116c3b;
+              ._en {
+                font-family: "FSMagistral" !important;
+              }
+            }
+            .detail {
+              font-family: "Robotos" !important;
+              font-size: 11px !important;
+              padding-top: 3px !important;
+            }
+            .line {
+              padding: 3px !important;
+              width: 75%;
+              float: left !important;
+              border-bottom: #116c3b 2px solid;
+              margin-right: 10px !important;
+            }
+            .rate {
+              padding-top: 3px !important;
+              float: left !important;
+              margin-right: 10px !important;
+              display: flex;
+              align-items: center;
+              gap: 10px;
+              font-family: "FSMagistralBold" !important;
+              font-size: 12px !important;
+            }
+          }
+        }
+      }
+      .slide {
+        width: 90%;
+      }
+    }
+  }
+}
+@media (max-width: 478px) {
+  .landding {
+    .header {
+      text-align: left !important;
+      padding-bottom: 20px !important;
+
+      .header_h1 {
+        font-size: 24px !important;
+        color: #116c3b;
+        font-family: "FSMagistralBold" !important;
+      }
+    }
+    .reasonChoose {
+      .function {
+        .feature {
+          padding: 10px !important;
+          .head {
+            font-size: 17px;
+          }
+        }
+
+        .borderFirst {
+          &::after {
+            content: "";
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            height: 66.66%;
+            /* 2/3 chiều cao */
+            border-right: #116c3b 1px solid !important;
+          }
+        }
+
+        .borderLast {
+          // border-bottom: #116c3b 1px solid !important;
+          border-right: none !important;
+        }
+      }
+    }
+
+    .priority {
+      .col-6 {
+        padding-left: 5px;
+        padding-right: 5px;
+      }
+    }
+    .feedback {
+      display: flex;
+      justify-content: space-between;
+      .navigate {
+        width: 20px !important;
+      }
+      .gradient-border-wrapper {
+        padding: 2px 2px 2px 2px;
+        background: linear-gradient(to right, #ffe201ff, #08a20eff);
+        border-radius: 150px;
+        border: none;
+        .body_slide {
+          display: flex;
+          background: white;
+          padding: 5px !important;
+          border-radius: 150px;
+          gap: 5px !important;
+          img {
+            max-width: 80px !important;
+            max-height: 80px !important;
+            border-radius: 50%;
+          }
+          .content {
+            text-align: left !important;
+            .name {
+              font-size: 12px !important;
+              font-family: "FSMagistralBold";
+              color: #116c3b;
+              ._en {
+                font-family: "FSMagistral" !important;
+              }
+            }
+            .detail {
+              font-family: "Robotos" !important;
+              font-size: 10px !important;
+              padding-top: 3px !important;
+            }
+            .line {
+              padding: 3px !important;
+              width: 75%;
+              float: left !important;
+              border-bottom: #116c3b 2px solid;
+              margin-right: 10px !important;
+            }
+            .rate {
+              padding-top: 3px !important;
+              float: left !important;
+              margin-right: 10px !important;
+              display: flex;
+              align-items: center;
+              gap: 10px;
+              font-family: "FSMagistralBold" !important;
+              font-size: 12px !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}

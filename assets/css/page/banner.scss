@@ -1,0 +1,42 @@
+.bannerChild {
+    width: 100%;
+    // display: flex;
+
+    .content {
+        color: #09592bff;
+        padding: 50px 50px 120px 50px;
+        font-size: 44px;
+        font-family: "FSMagistralBold";
+    }
+
+    background: linear-gradient(to right, #ffe201ff, #08a20eff);
+    border-radius: 25px;
+}
+
+.bannerMobile {
+    display: none;
+
+    .content {
+        color: #09592bff;
+        padding: 5px 0px;
+        font-size: 28px;
+        font-family: "FSMagistralBold";
+    }
+}
+
+@media (max-width: 768px) {
+    .bannerChild {
+        display: none;
+    }
+
+    .bannerMobile {
+        display: flex;
+        justify-content: center;
+        .content {
+            color: #09592bff;
+            padding: 10px 0px;
+            font-size: 28px;
+            font-family: "FSMagistralBold";
+        }
+    }
+}

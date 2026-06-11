@@ -1,0 +1,27 @@
+.bannerChild {
+  width: 100%;
+  .content {
+    color: #09592bff;
+    padding: 50px 50px 20px 50px;
+    font-size: 40px;
+    font-family: "FSMagistralBold";
+  }
+  .contentsecond {
+    max-width: 50%;
+    color: #09592bff;
+    font-size: 20px;
+    padding: 0px 0px 0px 50px;
+    font-family: "Robotomedium";
+  }
+  background: linear-gradient(to right, #ffe201ff, #08a20eff);
+  border-radius: 25px;
+  padding-bottom: 100px;
+}
+.bannerChildMobile {
+  display: none;
+}
+@media (max-width: 768px) {
+  .bannerChildMobile {
+    display: none;
+  }
+}

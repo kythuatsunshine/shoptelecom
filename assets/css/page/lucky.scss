@@ -1,0 +1,566 @@
+.lucky_body {
+    font-family: 'Roboto' !important;
+
+    #curve {
+        color: #FFFFFF;
+    }
+
+    .noRequire {
+        font-style: italic;
+        color: #F56C6C;
+        font-size: 12px;
+    }
+
+    @media only screen and (max-width: 1920px) {
+
+        .lang_info {
+            width: auto;
+            height: 100vh;
+            background-size: cover;
+            display: flex;
+            justify-content: end;
+            background-image: url("~assets/img/lucky/bg_lang.png");
+            align-items: center;
+
+            .right-55 {
+                width: 55vw;
+            }
+
+            .right-50 {
+                width: 50vw;
+            }
+
+            .right {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+
+                .logo {
+                    max-width: 400px;
+                    margin-bottom: 20px;
+                    margin-top: 10px;
+                }
+
+                .lang {
+                    /* Frame 427320783 */
+                    box-sizing: border-box;
+                    /* Auto layout */
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 80px;
+                    gap: 30px;
+                    // position: absolute;
+                    width: 400px;
+                    height: 500px;
+                    background: rgba(227, 188, 109, 0.34);
+                    border: 1px solid #FFFFFF;
+                    box-shadow: 0px 4px 35px rgba(0, 0, 0, 0.08);
+                    border-radius: 40px;
+
+                    .lang_item {
+                        /* Frame 427320779 */
+                        /* Auto layout */
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: space-around;
+                        align-items: center;
+                        padding: 20px 40px;
+                        gap: 16px;
+                        width: 240px;
+                        // height: 80px;
+                        background: #FEFCD6;
+                        box-shadow: 0px 12px 24px 6px rgba(228, 19, 19, 0.08), 0px 24px 48px 6px rgba(255, 248, 148, 0.48);
+                        border-radius: 30px;
+                        font-size: 24px;
+                    }
+                }
+
+                .rules {
+                    box-sizing: border-box;
+                    padding: 18px 56px;
+                    // position: absolute;
+                    width: 877px;
+                    max-width: 40vw;
+                    background: rgba(227, 188, 109, 0.34);
+                    border: 1px solid #FFFFFF;
+                    box-shadow: 0px 4px 35px rgba(0, 0, 0, 0.08);
+                    border-radius: 40px;
+
+                    .ruleStep {
+                        color: #9F1119;
+                        padding-right: 5px;
+                        font-weight: 700;
+                    }
+
+                    span {
+                        font-family: 'Roboto' !important;
+                        font-weight: 600;
+                    }
+
+                    .italic {
+                        font-style: italic;
+                        color: #F56C6C;
+                    }
+                }
+
+                .regis {
+                    box-sizing: border-box;
+                    padding: 16px 56px;
+                    max-width: 40vw;
+                    background: rgba(227, 188, 109, 0.34);
+                    border: 1px solid #FFFFFF;
+                    box-shadow: 0px 4px 35px rgba(0, 0, 0, 0.08);
+                    border-radius: 40px;
+                }
+
+                .titleHeder {
+                    font-family: 'Roboto';
+                    font-style: normal;
+                    font-weight: 600;
+                    font-size: 32px;
+                    text-align: center;
+                    color: #9F1119;
+                }
+            }
+        }
+
+        .buttonAccept {
+            /* Frame 427320780 */
+            /* Auto layout */
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            padding: 10px 40px;
+            gap: 16px;
+            width: 80%;
+            background: #9F1119;
+            color: #FFFFFF;
+            box-shadow: 0px 12px 24px 6px rgba(228, 19, 19, 0.08), 0px 24px 48px 6px rgba(255, 248, 148, 0.48);
+            border-radius: 12px;
+            margin-top: 10px;
+            font-family: 'Roboto' !important;
+            cursor: pointer;
+        }
+
+        .lucky {
+            width: auto;
+            height: 100vh;
+            background-image: url("~assets/img/lucky/vongquay.svg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center center;
+
+            .hc-luckywheel {
+                position: fixed;
+                top: 50%;
+                left: 50%;
+                margin-top: -215px;
+                margin-left: -215px;
+                border: 16px solid #e44025;
+                box-shadow: 0 2px 3px #333, 0 0 2px #000;
+            }
+        }
+
+        .win {
+            width: 100vw;
+            max-width: 100vw;
+            min-height: 100vh;
+            height: auto;
+            background-image: url("~assets/img/lucky/win.png");
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            .nameLucky {
+                font-style: italic;
+                order: 2;
+                max-width: 500px;
+                text-wrap: wrap;
+                color: #fde9ffda;
+                font-weight: 1000;
+                text-transform: uppercase;
+                font-size: 50px;
+                line-height: 70px;
+                text-align: center;
+                text-shadow: 3px 1px 1px #f37107, 2px 2px 1px #fbec16, 4px 2px 1px #000000;
+                padding-bottom: 10px;
+                padding-top: 70px;
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+        }
+
+        .contact {
+            width: 100vw;
+            max-width: 100vw;
+            min-height: 100vh;
+            height: auto;
+            background-image: url("~assets/img/lucky/contact.png");
+            background-size: cover;
+            background-position: center center;
+            display: flex;
+            justify-content: end;
+
+            .right {
+                width: 55vw;
+
+                .logo {
+                    max-width: 400px;
+                    margin-bottom: 20px;
+                    margin-top: 10px;
+                }
+
+                .congratulat {
+                    /* Frame 427320783 */
+                    box-sizing: border-box;
+                    /* Auto layout */
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 30px;
+                    gap: 30px;
+                    // position: absolute;
+                    width: 400px;
+                    height: 500px;
+                    background: rgba(227, 188, 109, 0.34);
+                    border: 1px solid #FFFFFF;
+                    box-shadow: 0px 4px 35px rgba(0, 0, 0, 0.08);
+                    border-radius: 40px;
+
+                    .titleHeder {
+                        font-family: 'Roboto';
+                        font-style: normal;
+                        font-weight: 600;
+                        font-size: 32px;
+                        text-align: center;
+                        color: #9F1119;
+                    }
+
+                    .contentBody {
+                        /* Chúc mừng quý khách đã trúng giải thưởng SH Mode Mã trúng thưởng của quý khách là 8386 Xin quý khách liên hệ với chúng tôi để nhận thưởng! */
+                        font-family: 'Roboto';
+                        font-style: normal;
+                        font-weight: 400;
+                        font-size: 22px;
+                        line-height: 26px;
+                        text-align: center;
+                        color: #9F1119;
+                    }
+                }
+
+                .buttonFacebook {
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 10px;
+                    color: #FFFFFF;
+                    background: #0866FF;
+                    border-radius: 16px;
+                    width: 90%;
+                    gap: 20px;
+
+                    img {
+                        max-width: 20px;
+                    }
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+        #curve {
+            font-weight: 500;
+            line-height: 1.1;
+        }
+
+        .lang_info {
+            width: 100vw;
+            max-width: 100vw;
+            min-height: 100vh;
+            height: auto;
+            background-image: url("~assets/img/lucky/mb_lang.png");
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+
+            .right-55 {
+                width: 100vw;
+            }
+
+            .right-50 {
+                width: 100vw;
+            }
+
+            .right {
+                height: auto;
+                display: flex;
+                flex-direction: column;
+                // align-items: center;
+                align-items: center;
+                justify-content: flex-start;
+
+                .logo {
+                    max-width: 90%;
+                    margin-bottom: 20px;
+                    margin-top: 10px;
+                }
+
+                .lang {
+                    /* Frame 427320783 */
+                    box-sizing: border-box;
+                    /* Auto layout */
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 80px;
+                    gap: 30px;
+                    // position: absolute;
+                    width: 400px;
+                    height: 500px;
+                    background: none;
+                    border: none;
+                    box-shadow: none;
+                    border-radius: 40px;
+
+                    .lang_item {
+                        /* Frame 427320779 */
+                        /* Auto layout */
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: space-around;
+                        align-items: center;
+                        padding: 20px 40px;
+                        gap: 16px;
+                        width: 240px;
+                        // height: 80px;
+                        background: #FEFCD6;
+                        box-shadow: 0px 12px 24px 6px rgba(228, 19, 19, 0.08), 0px 24px 48px 6px rgba(255, 248, 148, 0.48);
+                        border-radius: 30px;
+                        font-size: 24px;
+                    }
+                }
+
+                .rules {
+                    box-sizing: border-box;
+                    padding: 18px 30px;
+                    // position: absolute;
+                    width: 877px;
+                    max-width: 90vw;
+                    background: rgba(227, 188, 109, 0.34);
+                    border: 1px solid #FFFFFF;
+                    box-shadow: 0px 4px 35px rgba(0, 0, 0, 0.08);
+                    border-radius: 40px;
+
+                    .ruleStep {
+                        color: #9F1119;
+                        padding-right: 5px;
+                        font-weight: 700;
+                    }
+
+                    span {
+                        font-family: 'Roboto' !important;
+                        font-weight: 600;
+                    }
+
+                    .italic {
+                        font-style: italic;
+                    }
+                }
+
+                .regis {
+                    box-sizing: border-box;
+                    padding: 16px 0px;
+                    max-width: 90vw;
+                    background: none;
+                    border: none;
+                    box-shadow: none;
+                    border-radius: 40px;
+                }
+
+                .titleHeder {
+                    font-family: 'Roboto';
+                    font-style: normal;
+                    font-weight: 600;
+                    font-size: 26px;
+                    text-align: center;
+                    color: #9F1119;
+                }
+            }
+        }
+
+        .buttonAccept {
+            /* Frame 427320780 */
+            /* Auto layout */
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            padding: 10px 40px;
+            gap: 16px;
+            width: 70%;
+            background: #9F1119;
+            color: #FFFFFF;
+            box-shadow: 0px 12px 24px 6px rgba(228, 19, 19, 0.08), 0px 24px 48px 6px rgba(255, 248, 148, 0.48);
+            border-radius: 12px;
+            margin-top: 10px;
+            font-family: 'Roboto' !important;
+            cursor: pointer;
+        }
+
+        .lucky {
+            width: auto;
+            height: 100vh;
+            background-image: url("~assets/img/lucky/mb_lucky.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center center;
+
+            .logo {
+                max-width: 80%;
+                margin-bottom: 20px;
+                margin-top: 10px;
+            }
+
+            .hc-luckywheel {
+                border: none;
+                box-shadow: 0 2px 3px #333, 0 0 2px #000;
+                margin-left: 0px;
+                transform: translate(-50%, 5%);
+            }
+
+            .wrapper {
+                padding: 16px;
+                background-image: url("~assets/img/lucky/boder.png");
+                background-size: cover;
+                width: 320px;
+                height: 320px;
+                position: absolute;
+                bottom: -44px;
+                left: 50%;
+                /* right: 50%; */
+                transform: translate(-50%, 0%);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+        }
+
+        .win {
+            max-width: 100%;
+            height: auto;
+            background-image: url("~assets/img/lucky/mb_win.png");
+            background-size: cover;
+            background-position: center center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            .nameLucky {
+                font-style: italic;
+                order: 2;
+                max-width: 500px;
+                text-wrap: wrap;
+                color: #fde9ffda;
+                font-weight: 1000;
+                text-transform: uppercase;
+                font-size: 50px;
+                line-height: 70px;
+                text-align: center;
+                text-shadow: 3px 1px 1px #f37107, 2px 2px 1px #fbec16, 4px 2px 1px #000000;
+                padding-bottom: 10px;
+                padding-top: 70px;
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+        }
+
+        .contact {
+            width: 100vw;
+            max-width: 100vw;
+            min-height: 100vh;
+            height: auto;
+            background-image: url("~assets/img/lucky/mb_contact.png");
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+
+            .right {
+                width: 100vw;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                .logo {
+                    max-width: 90%;
+                    margin-bottom: 20px;
+                    margin-top: 10px;
+                }
+
+                .congratulat {
+                    /* Frame 427320783 */
+                    box-sizing: border-box;
+                    /* Auto layout */
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 30px;
+                    gap: 30px;
+                    // position: absolute;
+                    width: 400px;
+                    height: 500px;
+                    max-width: 100%;
+                    background: none;
+                    border: none;
+                    box-shadow: none;
+                    border-radius: 40px;
+
+                    .titleHeder {
+                        font-family: 'Roboto';
+                        font-style: normal;
+                        font-weight: 600;
+                        font-size: 26px;
+                        text-align: center;
+                        color: #9F1119;
+                    }
+
+                    .contentBody {
+                        /* Chúc mừng quý khách đã trúng giải thưởng SH Mode Mã trúng thưởng của quý khách là 8386 Xin quý khách liên hệ với chúng tôi để nhận thưởng! */
+                        font-family: 'Roboto';
+                        font-style: normal;
+                        font-weight: 400;
+                        font-size: 18px;
+                        line-height: 21px;
+                        text-align: center;
+                        color: #9F1119;
+                    }
+                }
+
+                .buttonFacebook {
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 10px;
+                    color: #FFFFFF;
+                    background: #0866FF;
+                    border-radius: 16px;
+                    width: 90%;
+                    gap: 20px;
+
+                    img {
+                        max-width: 20px;
+                    }
+                }
+            }
+        }
+    }
+
+}

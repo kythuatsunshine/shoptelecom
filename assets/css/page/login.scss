@@ -1,0 +1,50 @@
+.login-admin{
+  background-image: url("~assets/img/bg/login.png");
+  max-width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background-size: cover;
+  label{
+    color: #FFFFFF;
+  }
+    .center-right{
+      width: 50vw;
+      padding: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      .text-login{
+        text-align: center;
+        /* Đăng nhập */
+        font-style: normal;
+        font-weight: 500;
+        font-size: 40px;
+        line-height: 60px;
+        color: #FFFFFF;
+        padding-bottom: 20px;
+        font-family: "FSMagistralmedium";
+      }
+      .text-please{
+        font-style: normal;
+        font-family: "FSMagistralbook";
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 19px;
+        text-align: center;
+        letter-spacing: 0.5px;
+        color: #FFFFFF;
+        padding-bottom: 50px;
+      }
+      .form-login{
+        .v-input__slot{
+          color: #FFFFFF;
+          .v-label{
+            color: #FFFFFF !important;
+          }
+        }
+      }
+    }
+}

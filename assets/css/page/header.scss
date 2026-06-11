@@ -1,0 +1,31 @@
+.header {
+    .childMenu {
+        a {
+            color: #2c2f31 !important;
+            font-family: 'Robotomedium' !important;
+            font-style: normal;
+            font-weight: 500;
+            font-size: 18px !important;
+            line-height: 20px !important;
+            color: #2c2f31;
+        }
+
+    }
+    .dropdown-menu{
+        min-width: 0px !important; 
+    }
+    .main-menu {
+        gap: 30px;
+    }
+    .navbar-toggler{
+        border: none !important;
+    }
+}
+
+@media (max-width: 970px) {
+    .header {
+        .main-menu {
+            gap: 0px !important;
+        }
+    }
+}

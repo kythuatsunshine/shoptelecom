@@ -1,0 +1,20 @@
+@use "./page/header.scss";
+@use "./page/footer.scss";
+@use "./page/landing.scss";
+@use "./_font.scss";
+@use "./page/bannerChild.scss";
+@use "./page/about.scss";
+@use "./page/products.scss";
+@use "./page/rules.scss";
+@use "./page/contact.scss";
+@use "./page/productDetail.scss";
+@use "./page/lucky.scss";
+@use "./page/lucky_survey.scss";
+@use "./page/login.scss";
+@import "element-ui/lib/theme-chalk/index.css";
+body{
+//  font-family: "FSMagistral" !important;
+}
+.roboto{
+    font-family: "Robotos";
+}
